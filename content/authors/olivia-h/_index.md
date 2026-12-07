@@ -59,7 +59,7 @@ email: ''
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Graduate Research Assistant
+  - Graduate Research Assistants
 ---
 
 Olivia Hoemke is a graduate student in the Master of Arts in Psychological Research Program (MAPR) at Texas State University. She previously earned her B.S. in Cognitive Science from the University of California, Santa Cruz.
